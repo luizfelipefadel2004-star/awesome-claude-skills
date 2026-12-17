@@ -287,6 +287,7 @@
 - [bro](https://github.com/luchasarie/bro-skill) - Re-explain dense answers or pasted text in plain language.
 - [fly-mode](https://github.com/alextitonis/fly.ai/tree/main/skills/fly-mode) - Respond as a fruit fly using a modeled fly brain connectome.
 - [placecall](https://github.com/voygr-tech/placecall) - Call US businesses for bookings, inquiries, and quotes through PlaceCall.
+- - [PCdoc](https://github.com/luizfelipefadel2004-star/pcdoc) - Read-only Windows PC health check (battery, thermals, SMART, RAM, Wi-Fi, bloatware) that predicts hardware failures and builds an interactive dashboard with score, risks and fixes.
 
 ## 📰 Articles & Blog Posts
 
